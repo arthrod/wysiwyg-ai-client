@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@reduxjs/toolkit": "^1.9.7",
-    "axios": "^1.7.2",
+    "axios": "^1.15.0",
     "html-to-text": "^9.0.5",
     "jodit-pro-react": "^4.1.12",
     "js-file-download": "^0.4.12",
